@@ -1,18 +1,18 @@
-# Storage:
+# Storage
 
-### Storage Library Used: localForage
-### Database type: Indexed DB
-### Documentation: https://github.com/localForage/localForage
+> Storage Library Used: localForage\
+> Database type: Indexed DB\
+> Documentation: https://github.com/localForage/localForage
 
-# Object Model: 
+# Object Model
 
-### Type: JSON
-### Properties: id, address, timestamp
-### id: Unique ID generated for each JSON object
-### address: URL from the active browser tab
-### timestamp: Current timestamp from the system
+> Type: JSON\
+> Properties: id, address, timestamp
+> > id: Unique ID generated for each JSON object\
+> > address: URL from the active browser tab\
+> > timestamp: Current timestamp from the system
 
-# Pseudocode: 
+# Pseudo-code
 
 `function GENERATE_ID`
 > `RETURN new UNIQUE_ID`\
@@ -32,7 +32,7 @@
 
 	
 
-# Implementation: 
+# Implementation
 
 saveURL(): Triggered by the saveLinkButton event listener
 * Calls chrome.tabs.query to retrieve the url
@@ -45,7 +45,7 @@ generateID(): Generates the unique ID for each object saved in the Indexed DB
 getCurrentTimeStamp(): Gets the current timestamp from the system
 * Returns the current timestamp to be used as the timestamp property value on the JSON object
 
-# Sample object: 
+# Sample object
 
 | Key  | Value |
 | ------------- | ------------- |
