@@ -30,6 +30,13 @@
 > `save urlObject`\
 `END`
 
+`function FROM_CLIPBOARD`
+> `urlObject ←new JSON object`\
+> `urlObject address ←get URL from clipboard <-validate URL`\
+> `urlObject id ←GENERATE_ID`\
+> `urlObject timestamp ←GET_CURRENT_TIMESTAMP`\
+> `save urlObject`\
+`END`
 	
 
 # Implementation
@@ -44,6 +51,11 @@ generateID(): Generates the unique ID for each object saved in the Indexed DB
 
 getCurrentTimeStamp(): Gets the current timestamp from the system
 * Returns the current timestamp to be used as the timestamp property value on the JSON object
+
+clipboardlink(): 
+* Retrieves URL from clipboard validated using validation check
+* Creates the JSON object
+* Calls the localforage.setItem to persist the object in Indexed DB as a key/value pair
 
 # Sample object
 
