@@ -1,6 +1,3 @@
-# Links Validation
-
-This function should be helpful to identify the given url as valid or not.
 
 **Purpose:**
 The function should able to identify invalid URLs and alert the user.
